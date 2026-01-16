@@ -7,7 +7,7 @@ function welcomeMessage() {
         userResponse = "Guest";
     }
 
-    document.getElementById("welcome-speech").innerText = `Welcome, ${userResponse}! to our AuroraTech Solutions website!`;
+    document.getElementById("welcome-speech").innerText = `Welcome, ${userResponse}! to AuroraTech Solutions website!`;
 }
 
 // function validateForm() { 
