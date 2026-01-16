@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Haekal</title>
+
+    <!-- css external -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- taiwind css cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="">
+
+    <!-- Header content -->
+    <header class="main-header px-8 py-4 bg-white shadow-md sticky top-0 z-50">
+        <!-- logo -->
+        <div class="logo">
+
+        </div>
+
+        <nav class="flex gap-4">
+            <a class="px-4 py-2 rounded hover:bg-sky-600 hover:text-white transition" href="#home-page">Home</a>
+            <a class="px-4 py-2 rounded hover:bg-sky-600 hover:text-white transition" href="#our-profile-page">Our
+                Profile</a>
+            <a class="px-4 py-2 rounded hover:bg-sky-600 hover:text-white transition"
+                href="#portofolio-page">Portofolio</a>
+            <a class="px-4 py-2 rounded hover:bg-sky-600 hover:text-white transition" href="#message-us-page">Message
+                Us</a>
+        </nav>
+    </header>
+
+    <hr />
+
+    <!-- main content -->
+    <main>
+        <!-- home page -->
+        <section id="home-page" class="min-h-screen flex items-center px-10">
+            <div class="max-w-xl">
+                <h2 class="text-4xl font-bold mb-4 mt-10" id="welcome-speech">Welcome to AuroraTech Solutions!</h2>
+                <p class="italic text-lg mb-6">Innovating Today, Shapping Tomorrow!</p>
+                <img class="ml-90" src="image/laptop.png" alt="laptop">
+            </div>
+        </section>
+
+        <hr class="my-10" />
+
+
+        <!-- our profile page -->
+        <section id="our-profile-page" class="px-10 py-10 bg-white">
+            <h2 class="text-3xl font-bold text-center mb-10">About us</h2>
+
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <p>AuroraTech Solutions adalah perusahaan teknologi yang berfokus pada inovasi digital untuk membantu
+                    bisnis berkembang di era modern.</p>
+                <p>Memberikan solusi digital yang sederhana, efektif, dan berdampak positif bagi bisnis dan masyarakat.
+                </p>
+                <p>Menjadi mitra teknologi terpercaya yang mendorong transformasi digital berkelanjutan.</p>
+            </div>
+
+            <h3 class="text-2xl font-bold text-center mt-14 mb-6">Headquarters</h3>
+            <div class="flex justify-center gap-10">
+                <div class="flex flex-col items-center">
+                    <img class="w-32 h-32 object-cover rounded-lg shadow" src="image/Jakarta.jpeg"/>
+                    <p class="mt-2 text-center font-semibold">Jakarta</p>
+                </div>
+                
+                <div class="flex flex-col items-center">
+                    <img class="w-32 h-32 object-cover rounded-lg shadow" src="image/medan.webp"/>
+                    <p class="mt-2 text-center font-semibold">Medan</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <img class="w-32 h-32 object-cover rounded-lg shadow" src="image/bandung.jpg"/>
+                    <p class="mt-2 text-center font-semibold">Bandung</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-10 " />
+
+        <!-- portofolio page -->
+        <section id="portofolio-page" class="px-10 py-14">
+            <h2 class="text-3xl font-bold text-center mb-8">Our Portofolio</h2>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full border border-gray-300 bg-white rounded-lg shadow">
+                    <thead class="bg-sky-600 text-white">
+                        <tr>
+                            <th class="px-6 py-3 text-left">Proyek</th>
+                            <th class="px-6 py-3 text-left">Deskripsi</th>
+                            <th class="px-6 py-3 text-left">Teknologi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t">
+                            <td class="px-6 py-4 font-medium">Company Profile Website</td>
+                            <td class="px-6 py-4">
+                                Website company profile untuk memperkenalkan layanan dan visi perusahaan.
+                            </td>
+                            <td class="px-6 py-4">HTML, Tailwind CSS, JavaScript</td>
+                        </tr>
+
+                        <tr class="border-t">
+                            <td class="px-6 py-4 font-medium">Sistem Informasi Akademik</td>
+                            <td class="px-6 py-4">
+                                Aplikasi web untuk pengelolaan data siswa, nilai, dan laporan akademik.
+                            </td>
+                            <td class="px-6 py-4">PHP, MySQL, Bootstrap</td>
+                        </tr>
+
+                        <tr class="border-t">
+                            <td class="px-6 py-4 font-medium">Form Message Us</td>
+                            <td class="px-6 py-4">
+                                Fitur form interaktif untuk menerima pesan dari pengunjung website.
+                            </td>
+                            <td class="px-6 py-4">JavaScript, Tailwind CSS</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr class="my-10" />
+
+
+        <!-- message-us page -->
+        <section id="message-us-page" class="px-10 py-14 bg-white">
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Hubungi kami</h2>
+                    <p class="mb-6 text-gray-600">Punya pertanyaan seputar perusahaan? tinggalkan pesan anda untuk kami!
+                    </p>
+
+
+                    <form id="messageForm" class="space-y-4">
+                        <div>
+                            <label class="block mb-1 font-medium" for="nama">Nama:</label>
+                            <input class="w-full p-2 border rounded" type="text" name="nama" id="nama" required />
+                        </div>
+
+
+                        <div>
+                            <label class="block mb-1 font-medium">Jenis Kelamin:</label>
+                            <select id="jk" class="w-full p-2 border rounded" required>
+                                <option value="">Pilih</option>
+                                <option value="Laki-Laki">Laki-Laki</option>
+                                <option value="Perempuan">Perempuan</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block mb-1 font-medium" for="">Tanggal Lahir:</label>
+                            <input class="w-full p-2 border rounded" type="date" id="tgllahir" required />
+                        </div>
+
+                        <div>
+                            <label class="block mb-1 font-medium">Pesan:</label>
+                            <textarea class="w-full p-2 border rounded" id="pesan" rows="4"></textarea>
+                        </div>
+                        <button class="px-6 py-2 bg-sky-600 text-white rounded hover:bg-sky-700 transition"
+                            type="submit">
+                            Kirim
+                        </button>
+                    </form>
+                </div>
+                <div class="border rounded-lg p-6 bg-gray-50 shadow" id="hasil">
+                    <h3 class="text-xl mb-4">Pesan anda sangat membantu kami untuk meningkatkan kualitas yang kami
+                        miliki, terima kasih!</h3>
+                    <p><strong>Nama:</strong> <span id="outNama">-</span></p>
+                    <p><strong>Jenis Kelamin:</strong> <span id="outJk">-</span></p>
+                    <p><strong>Tanggal Lahir:</strong> <span id="outTgl">-</span></p>
+                    <p><strong>Pesan</strong> <span id="outPesan">-</span></p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- footer content -->
+    <footer>
+        <p class="text-center py-6 bg-gray-200 mt-10">©2026 AuroraTech Solutions. All right reserved.</p>
+    </footer>
+
+    <!-- javascript external -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
